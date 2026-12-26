@@ -1,34 +1,18 @@
-/*!
-* Start Bootstrap - New Age v6.0.7 (https://startbootstrap.com/theme/new-age)
-* Copyright 2013-2023 Start Bootstrap
-* Licensed under MIT (https://github.com/StartBootstrap/startbootstrap-new-age/blob/master/LICENSE)
-*/
-//
-// Scripts
-// 
+const menu = document.getElementById('navbarResponsive');
+const toggle = document.querySelector('#mainNav .navbar-toggler');
 
-window.addEventListener('DOMContentLoaded', event => {
+function showMenu(open) {
+    menu.classList.toggle('show', open);
+    toggle.setAttribute('aria-expanded', String(open));
+}
 
-    // Activate Bootstrap scrollspy on the main nav element
-    const mainNav = document.body.querySelector('#mainNav');
-    if (mainNav) {
-        new bootstrap.ScrollSpy(document.body, {
-            target: '#mainNav',
-            offset: 74,
-        });
-    };
-
-    // Collapse responsive navbar when toggler is visible
-    const navbarToggler = document.body.querySelector('.navbar-toggler');
-    const responsiveNavItems = [].slice.call(
-        document.querySelectorAll('#navbarResponsive .nav-link')
-    );
-    responsiveNavItems.map(function (responsiveNavItem) {
-        responsiveNavItem.addEventListener('click', () => {
-            if (window.getComputedStyle(navbarToggler).display !== 'none') {
-                navbarToggler.click();
-            }
-        });
-    });
-
+toggle.addEventListener('click', () => showMenu(!menu.classList.contains('show')));
+document.getElementById('mainNav').addEventListener('click', event => {
+    if (event.target.closest('a')) showMenu(false);
+});
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.classList.contains('show')) {
+        showMenu(false);
+        toggle.focus();
+    }
 });
