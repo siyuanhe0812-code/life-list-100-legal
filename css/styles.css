@@ -11221,3 +11221,29 @@ h1, .h1, h2, .h2, h3, .h3, h4, .h4, h5, .h5, h6, .h6,
   letter-spacing: -0.02em;
   color: #181c26;
 }
+/* Life List 100 product page */
+#how, #faq, #download { scroll-margin-top: 4.5rem; }
+#how, #faq { color: #181c26; padding-block: clamp(3rem, 6vw, 6rem); }
+#how h2, #faq h2, #download h2 {
+  font-size: clamp(2rem, 3.25vw, 3rem);
+  letter-spacing: -.035em;
+  font-weight: 600;
+  margin-bottom: 2.5rem;
+}
+#how h3 { display:flex; align-items:center; gap:.75rem; font-size:1.65rem; }
+#how p, #faq p { font-size:1.1rem; line-height:1.65; color:#485569; margin: .75rem 0 0; }
+#faq { background:#f8f9fc; }
+#faq details { border-bottom:1px solid #d9e1ee; }
+#faq summary { display:flex; align-items:center; justify-content:space-between; gap:1rem; font-weight:700; font-size:1.12rem; padding:1.15rem 0; cursor:pointer; }
+#faq summary::-webkit-details-marker { display:none; }
+#faq summary::after { content:'+'; font-size:1.5rem; line-height:1; color:#526789; }
+#faq details[open] summary::after { content:'−'; }
+#faq p { margin:0 1.5rem 1.25rem 0; }
+#faq a { color:#344f80; }
+@media(max-width:575px){
+  body .container.px-5 { padding-inline:1.5rem!important; }
+  .masthead h1.display-1 { font-size:clamp(2.25rem,10vw,3rem); }
+  .masthead .lead { font-size:1.08rem; margin-bottom:1.5rem!important; }
+  .masthead { padding-top:7rem; padding-bottom:3rem; }
+  #faq h2 { margin-bottom:1rem; }
+}
