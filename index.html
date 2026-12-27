@@ -38,6 +38,23 @@
         <link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,500;0,600;0,700;1,300;1,500;1,600;1,700&amp;display=swap" rel="stylesheet" />
         <!-- Core theme CSS (includes Bootstrap)-->
         <link href="css/styles.css" rel="stylesheet" />
+        <link rel="stylesheet" href="js/cookieconsent.css" />
+        <style>
+            #cc-main {
+                --cc-font-family: "Mulish", system-ui, sans-serif;
+                --cc-primary-color: #181c26;
+                --cc-secondary-color: #475569;
+                --cc-btn-primary-bg: #26334a;
+                --cc-btn-primary-border-color: #26334a;
+                --cc-btn-primary-hover-bg: #101828;
+                --cc-btn-primary-hover-border-color: #101828;
+                --cc-btn-border-radius: 0.7rem;
+                --cc-modal-border-radius: 1.15rem;
+            }
+            #cc-main .cm__title { font-family: "Outfit", system-ui, sans-serif !important; font-size: 1.16rem; }
+            #privacy-choice { background: transparent; border: 0; padding: 0; color: #b6c1d2; }
+            #privacy-choice:hover, #privacy-choice:focus-visible { text-decoration: underline; color: white; }
+        </style>
     </head>
     <body id="page-top">
         <!-- Start Bootstrap - New Age v6.0.7 (https://startbootstrap.com/theme/new-age) - Licensed under MIT -->
@@ -169,10 +186,14 @@
                     <a href="https://siyuanhe0812-code.github.io/life-list-100-legal/terms.html" target="_blank" rel="noopener">Terms</a>
                     <span class="mx-1">&middot;</span>
                     <a href="https://siyuanhe0812-code.github.io/life-list-100-legal/support.html" target="_blank" rel="noopener">Support</a>
+                    <span class="mx-1" hidden id="choice-divider">&middot;</span>
+                    <button type="button" id="privacy-choice" hidden>Cookie settings</button>
                 </div>
             </div>
         </footer>
         <!-- Core theme JS-->
         <script src="js/scripts.js"></script>
+        <script src="js/cookieconsent.umd.js"></script>
+        <script src="js/analytics.js"></script>
     </body>
 </html>
