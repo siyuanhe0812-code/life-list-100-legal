@@ -15,26 +15,33 @@
 </head>
 <body>
   <h1>Privacy Policy</h1>
-  <div class="meta">Life List 100 (Global Edition) · Effective Date: December 1, 2026</div>
+  <div class="meta">Life List 100 (Global Edition) · Original effective date: December 1, 2026 · This update is effective December 30, 2026.</div>
+  <p>This page covers version 1.0.2 and the test release of version 1.0.3. The test release uses our live account and sync services. See <a href="./support.html#testing">help for testers</a>.</p>
 
-  <p>Life List 100 ("we", "our", or "the App") respects your privacy and is designed around anonymity, gender-free sincerity, and user data sovereignty.</p>
+  <h2>1. Accounts, email and network logs</h2>
+  <p>You can start as a guest. When you connect, Supabase handles sign-in and stores your account ID and profile. We can link activity, purchases and synced entries to that ID. In version 1.0.3, if you link an email, we use it to verify your account, sign you in and help you reset your password.</p>
+  <p>When you link an email address or reset your password, Supabase uses Brevo to send verification codes. Delivery can be delayed or fail. Brevo processes your email address and the message, including the one-time code. We disable stored message previews, keep delivery logs for one month and use anonymous tracking to count opens and clicks. Enter codes only in Life List 100. Support will never ask you to send a code.</p>
+  <p>When the app connects to our servers, Supabase processes your IP address. Its request logs can retain an approximate country and city inferred from your network connection. These estimates may be inaccurate. They are available for service monitoring and troubleshooting even when personal sync is off.</p>
+  <p>We use regional summaries from Apple and Google for audience statistics. We do not use network location for matching or marketing.</p>
 
-  <h2>1. Information We Collect</h2>
-  <ul>
-    <li><strong>Account Data:</strong> Anonymous session identifiers on first launch, and optionally your Apple ID, Google account, or email address if you choose to link your account. We never ask for or store your gender.</li>
-    <li><strong>Your Life List & Interactions:</strong> Wishes you swipe right on, bless with a heart, skip, write yourself, complete, and organize with personal tags.</li>
-    <li><strong>Private Commemorative Memories:</strong> Optional photos, reflections, locations, and voice notes you attach to completed wishes. These files are stored strictly privately under your user ID and are never published to the public pool or visible to other users.</li>
-    <li><strong>Subscription Status:</strong> Non-sensitive subscription tier and expiration timestamps processed via Apple App Store / Google Play (we never see or store your payment card numbers).</li>
-  </ul>
+  <h2 id="sync">2. Your list and personal sync</h2>
+  <p>In the 1.0.3 test release, Personal sync is optional on each device. With your permission, it sends existing and future list entries, including wishes you write, card choices, completion details and written journals, to Supabase. Photos, location notes and recordings stay on the device where you added them.</p>
+  <p>Turning Personal sync off stops these transfers on that device. Existing cloud copies stay in your account until removed. The separate preset card sync setting is off by default. If enabled, it sends card IDs and your choices.</p>
+  <p id="earlier-uploads">Version 1.0.2 could send photos, reflections, location notes and tags to our servers. Our servers now restrict changes from that version and no longer accept new memory photo uploads from it. <a href="./support.html#earlier-version">Check which changes may stay on your device</a>. Updating the app or switching off Personal sync does not erase earlier uploads. You can <a href="./support.html#account-deletion">request deletion of your account and data</a> even if you no longer have the app. We need to verify ownership before deleting an account.</p>
 
-  <h2>2. Strict Anonymity in the Public Wish Pool</h2>
-  <p>Wishes you submit to the public pool are reviewed by automated safety filters and completely stripped of author identity before appearing to other explorers. Other users can never view who wrote a public wish.</p>
+  <h2>3. Paused services and purchases</h2>
+  <p>Community posts, matching, chat and cloud portrait generation are paused. Portraits already saved on your device remain there. To report a concern or request removal of a public wish, <a href="./support.html#safety">contact support</a>. We may review relevant content to handle your report.</p>
+  <p>The test app may still show these controls. If you submit your birth month and year for an age check or report a saved portrait, the app may send the request even when the service cannot complete it. A portrait report includes the reason and a generation ID or an older-portrait label. It does not upload the image again.</p>
+  <p>We are not sending match or message alerts. The setting is off by default. If you try to enable alerts in the test release, the app may register an installation identifier with your account and session. Google Firebase Cloud Messaging and, on iOS, Apple Push Notification service may process device tokens. Firebase may also process device and app details such as model, system version, language and time zone for diagnostics.</p>
+  <p>Apple or Google processes your payment. We use store transaction identifiers, purchase verification data and membership status, including any expiration date, to verify and restore purchases and handle renewals, refunds and disputes. We do not receive your payment card number.</p>
 
-  <h2>3. Optional Soul Matching</h2>
-  <p>Soul Matching is 100% opt-in and can be toggled off at any time in Profile → Settings. When off, you are immediately excluded from matching pools and continue using the App purely as a personal bucket-list tool.</p>
-
-  <h2>4. One-Tap Permanent Account Deletion (GDPR & Apple 5.1.1(v))</h2>
-  <p>You may permanently delete your account at any time inside the App via <strong>Profile → Delete Account Permanently</strong>. Deletion immediately and permanently erases your profile, Life List, private photos, matches, chat messages, and authentication credentials.</p>
+  <h2 id="retention">4. Account deletion and retention</h2>
+  <p>You can <a href="./support.html#account-deletion">request account and data deletion</a> in the app or by email without reinstalling. We use Proton Mail to receive and reply to support messages. We use your email address and the details you provide to verify ownership and handle your request. An email alone cannot establish ownership of a guest account.</p>
+  <p>Once deletion is complete, your account, profile, synced entries, private uploads, matches and messages are removed from the active service. We remove the text and authorship of your published wishes. Others may keep placeholders and their own notes. Copies on other devices or shared outside the app may remain.</p>
+  <p>After a successful in-app deletion in version 1.0.3, we keep a hash of the account and request identifiers so the original installation can check the result for up to 30 days. Expired hashes are cleared when the next deletion receipt is issued. Email requests do not generate this receipt.</p>
+  <p>Our policy calls for manual review of ordinary reports, appeals and related correspondence 90 days after final closure. We may retain safety records to protect people, maintain blocks or comply with legal obligations. Serious cases and preservation requests are handled separately.</p>
+  <p>Deleted records may remain in encrypted backups we manage. Our backup policy calls for review at 30 days and retention of at least one copy we have verified we can restore. We may keep a copy longer if it is our only verified recovery point or if we need it for a safety investigation, a dispute or a legal requirement. This review does not guarantee deletion on day 30.</p>
+  <p>We may retain store notifications and transaction information needed for purchase verification, disputes or legal obligations. Deleting your account does not cancel a store subscription.</p>
 
   <h2 id="website-analytics">5. Optional website analytics</h2>
   <p>Updated December 27, 2026. This section applies to the Life List 100 website, independently of the app. You can use the website and open the App Store without analytics.</p>
